@@ -442,6 +442,11 @@
       contentHeight = inner.scrollHeight;
       scale = Math.min(1, available / contentHeight);
       inner.style.width = (stage.clientWidth / scale) + 'px';
+      contentHeight = inner.scrollHeight;
+      if(contentHeight * scale > available){
+        scale = Math.min(1, available / contentHeight);
+        inner.style.width = (stage.clientWidth / scale) + 'px';
+      }
     }
     inner.style.minHeight = Math.ceil(available / scale) + 'px';
     inner.style.transform = scale < 1 ? 'scale(' + scale + ')' : 'none';
