@@ -398,12 +398,12 @@
     var available = stage.clientHeight - safeTop - safeBottom;
 
     var tiers = [
-      { minCount: 0, maxCount: 3,  font: 18,   gap: 12, groupGap: 14, title: 26, logo: 72, bicolorLogo: 58, subtitle: 12, groupTitle: 11 },
-      { minCount: 0, maxCount: 8,  font: 16,   gap: 11, groupGap: 12, title: 25, logo: 66, bicolorLogo: 54, subtitle: 11, groupTitle: 10 },
-      { minCount: 9, maxCount: 13, font: 14,   gap: 9,  groupGap: 10, title: 24, logo: 60, bicolorLogo: 50, subtitle: 11, groupTitle: 10 },
-      { minCount: 14, maxCount: 99, font: 12.5, gap: 7, groupGap: 8,  title: 22, logo: 54, bicolorLogo: 46, subtitle: 10.5, groupTitle: 9.5 },
-      { minCount: 14, maxCount: 99, font: 11.5, gap: 5, groupGap: 6,  title: 20, logo: 48, bicolorLogo: 42, subtitle: 10, groupTitle: 9 },
-      { minCount: 14, maxCount: 99, font: 10.5, gap: 4, groupGap: 5,  title: 19, logo: 42, bicolorLogo: 38, subtitle: 9.5, groupTitle: 8.5 }
+      { minCount: 0, maxCount: 3,   font: 18,   gap: 12, groupGap: 14, title: 26, logo: 108, bicolorLogo: 86, subtitle: 12,   groupTitle: 11 },
+      { minCount: 0, maxCount: 8,   font: 16,   gap: 11, groupGap: 12, title: 25, logo: 100, bicolorLogo: 82, subtitle: 11,   groupTitle: 10 },
+      { minCount: 9, maxCount: 13,  font: 14,   gap: 9,  groupGap: 10, title: 24, logo: 92,  bicolorLogo: 78, subtitle: 11,   groupTitle: 10 },
+      { minCount: 14, maxCount: 999, font: 12.5, gap: 7,  groupGap: 8,  title: 22, logo: 84,  bicolorLogo: 72, subtitle: 10.5, groupTitle: 9.5 },
+      { minCount: 14, maxCount: 999, font: 11.5, gap: 5,  groupGap: 6,  title: 20, logo: 74,  bicolorLogo: 66, subtitle: 10,   groupTitle: 9 },
+      { minCount: 14, maxCount: 999, font: 10.5, gap: 4,  groupGap: 5,  title: 19, logo: 64,  bicolorLogo: 60, subtitle: 9.5,  groupTitle: 8.5 }
     ];
 
     var startIdx = tiers.findIndex(function(t){ return count >= t.minCount && count <= t.maxCount; });

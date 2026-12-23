@@ -345,9 +345,9 @@
   .board-eyebrow .rule{ width:20px; height:1px; background:currentColor; }
   .board-logo-wrap{
     display:flex; align-items:center; justify-content:center;
-    width:var(--logo-size,66px); height:var(--logo-size,66px); margin:0 auto 8px;
+    width:var(--logo-size,96px); height:var(--logo-size,96px); margin:0 auto 8px;
   }
-  .board-logo{ display:block; width:calc(100% - 8px); height:calc(100% - 8px); object-fit:contain; }
+  .board-logo{ display:block; width:100%; height:100%; object-fit:contain; }
   .board-title{
     margin:0 0 3px; color:var(--board-ink);
     font:var(--board-title-weight) var(--title-size,25px)/1.05 var(--board-display);
@@ -392,10 +392,8 @@
   .board[data-theme="papel"] .board-eyebrow .rule:first-child,
   .board[data-theme="bicolor"] .board-eyebrow .rule:first-child{ display:none; }
   .board[data-theme="papel"] .board-logo-wrap{
-    float:right; width:var(--bicolor-logo-size,56px); height:var(--bicolor-logo-size,56px); margin:0 0 6px 12px;
+    float:right; width:var(--bicolor-logo-size,82px); height:var(--bicolor-logo-size,82px); margin:0 0 6px 12px;
   }
-  .board[data-theme="papel"] .board-logo,
-  .board[data-theme="bicolor"] .board-logo{ width:100%; height:100%; }
   .board[data-theme="papel"] .board-page-label,
   .board[data-theme="bicolor"] .board-page-label{ align-self:flex-start; }
   .board[data-theme="bicolor"] .board-inner{ padding:0 0 16px; gap:var(--group-gap,10px); }
@@ -404,16 +402,16 @@
     padding:14px 20px 12px; background:#F4A220; text-align:left;
   }
   .board[data-theme="bicolor"][data-format="status"] .board-header{ padding-top:56px; }
-  .board[data-theme="bicolor"] .board-logo-wrap{ float:right; width:var(--bicolor-logo-size,54px); height:var(--bicolor-logo-size,54px); margin:0 0 5px 10px; }
+  .board[data-theme="bicolor"] .board-logo-wrap{ float:right; width:var(--bicolor-logo-size,80px); height:var(--bicolor-logo-size,80px); margin:0 0 5px 12px; }
   .board[data-theme="bicolor"] .board-groups,
   .board[data-theme="bicolor"] .board-page-label{ margin-right:20px; margin-left:20px; }
   .board[data-theme="bicolor"] .board-footer{ margin-right:20px; margin-left:20px; }
 
   .comanda-logo-wrap{
     display:flex; align-items:center; justify-content:center;
-    width:96px; height:96px; margin:0 auto 16px;
+    width:112px; height:112px; margin:0 auto 14px;
   }
-  .comanda-logo{ display:block; width:calc(100% - 8px); height:calc(100% - 8px); object-fit:contain; }
+  .comanda-logo{ display:block; width:100%; height:100%; object-fit:contain; }
   .board-actions{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:16px; }
   .board-actions .btn{ min-height:44px; padding:10px 8px; font-size:12px; }
   .btn-download{ background:#2B190E; color:#FAF3E3; }
